@@ -1,114 +1,50 @@
-# Hi, I'm Manas Jha 👋
+### Hi, I'm Manas Jha
 
-I'm a web developer who enjoys building full-stack web applications and learning how real systems work behind the scenes.
+Full-stack developer building web applications with **Next.js, React, TypeScript, Node.js, MongoDB, and Prisma**. I mostly enjoy working on backend logic, authentication flows, and clean frontend interfaces.
 
-Most of my work is focused on the **MERN stack**, and I like building projects that simulate real-world applications rather than simple tutorial projects.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/manas-jha1111)
+[![Email](https://img.shields.io/badge/manasjha2233%40gmail.com-18181B?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:manasjha2233@gmail.com)
+[![CodeForge Live](https://img.shields.io/badge/Live_App-CodeForge-18181B?style=flat-square&logo=vercel&logoColor=FFFFFF)](https://codeforge-two-jade.vercel.app)
 
----
+## Projects
 
-## 🚀 Projects
+### [CodeForge](https://github.com/manas-jha19/CodeForge)
+An online DSA practice and code execution platform where users solve problems in **JavaScript, Python, and Java**, save questions into custom study playlists, and track their submission history.
 
-### StaySphere
+[Live App](https://codeforge-two-jade.vercel.app) · [Source Code](https://github.com/manas-jha19/CodeForge)
 
-StaySphere is a full-stack property listing web application inspired by platforms like Airbnb.
+| Landing Page | Split-Pane IDE |
+| :---: | :---: |
+| [![CodeForge Home](https://raw.githubusercontent.com/manas-jha19/CodeForge/main/public/screenshots/home.png)](https://codeforge-two-jade.vercel.app) | [![CodeForge IDE](https://raw.githubusercontent.com/manas-jha19/CodeForge/main/public/screenshots/problem-ide.png)](https://codeforge-two-jade.vercel.app/problems) |
 
-The goal of this project was to practice real backend concepts such as authentication, database relationships, image uploads, and location-based features.
+- Built a split-pane **Monaco Editor** workspace connected to **Judge0** through Next.js Server Actions, loading test cases from PostgreSQL on the server so grading stays tamper-proof.
+- Added difficulty and topic filters, custom study playlists, and a profile dashboard with solved counts, grouped submission history, and a 6-month activity calendar.
+- Implemented **Clerk** authentication with PostgreSQL user syncing and an admin-only problem creation studio validated with **Zod**.
 
-**Live Project**
-https://staysphere-4ea7.onrender.com/
+`Next.js 16` `TypeScript` `Prisma ORM` `PostgreSQL` `Clerk` `Judge0` `Tailwind CSS`
 
-**Key Features**
+<br />
 
-* User authentication and authorization
-* Create, edit and delete property listings
-* Image upload support
-* Reviews system
-* Location integration using Mapbox
-* Server-side validation
+### [StaySphere](https://github.com/manas-jha19/StaySphere)
+A full-stack property listing web app inspired by Airbnb, built around core backend workflows like authentication, relational data modeling, image uploads, and maps.
 
-**Tech Stack**
+[Live App](https://staysphere-4ea7.onrender.com/) · [Source Code](https://github.com/manas-jha19/StaySphere)
 
-Node.js
-Express.js
-MongoDB
-EJS
-Bootstrap
-Mapbox
+- Implemented user authentication, session handling, and owner-based permissions for creating, editing, and deleting property listings and reviews.
+- Integrated cloud image uploads, server-side validation, and interactive **Mapbox** location pins.
 
----
+`Node.js` `Express.js` `MongoDB` `EJS` `Bootstrap` `Mapbox`
 
-### React Weather App
+## Tech Stack
 
-A simple weather application that fetches real-time weather data from an API.
-
-This project helped me practice working with React components, APIs and state management.
-
-**Live Project**
-https://weather-app-e9j2iziw5-manasjha2233-2266s-projects.vercel.app/
-
-**Features**
-
-* Search weather by city
-* Real-time weather information
-* Clean and responsive UI
-
-**Tech Used**
-
-React
-JavaScript
-Weather API
+| Category | Tools |
+| :--- | :--- |
+| **Languages** | JavaScript (ES6+), TypeScript, HTML, CSS |
+| **Frontend** | Next.js, React, Tailwind CSS, shadcn/ui, Bootstrap, EJS |
+| **Backend** | Node.js, Express.js, Next.js Server Actions, REST APIs, Clerk |
+| **Database** | MongoDB, Prisma ORM, PostgreSQL (Neon) |
+| **Tools** | Git, GitHub, Docker, Linux, Vercel |
 
 ---
 
-## 🛠 Tech Stack
-
-**Languages**
-
-JavaScript
-HTML
-CSS
-
-**Frontend**
-
-React
-EJS
-Bootstrap
-
-**Backend**
-
-Node.js
-Express.js
-
-**Database**
-
-MongoDB
-
-**Tools**
-
-Git
-GitHub
-Linux
-VS Code
-
----
-
-## 📚 Currently Improving
-
-* Advanced MERN stack development
-* Backend architecture and project structure
-* Writing cleaner and more maintainable code
-
----
-
-## 📌 About Me
-
-I enjoy learning new technologies and building practical projects that help me understand how modern web applications are built.
-
-My goal is to become a strong full-stack developer by continuously improving my backend knowledge and system design skills.
-
----
-
-## 📫 Connect With Me
-
-GitHub
-https://github.com/manas-jha19
+Open to **Full-Stack Developer** roles and internships — feel free to reach out on [LinkedIn](https://www.linkedin.com/in/manas-jha1111) or via [email](mailto:manasjha2233@gmail.com).
