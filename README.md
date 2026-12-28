@@ -4,7 +4,8 @@ Full-stack developer building web applications with **Next.js, React, TypeScript
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/manas-jha1111)
 [![Email](https://img.shields.io/badge/manasjha2233%40gmail.com-18181B?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:manasjha2233@gmail.com)
-[![CodeForge Live](https://img.shields.io/badge/Live_App-CodeForge-18181B?style=flat-square&logo=vercel&logoColor=FFFFFF)](https://codeforge-two-jade.vercel.app)
+[![CodeForge Live](https://img.shields.io/badge/Live-CodeForge-18181B?style=flat-square&logo=vercel&logoColor=FFFFFF)](https://codeforge-two-jade.vercel.app)
+[![StaySphere Live](https://img.shields.io/badge/Live-StaySphere-18181B?style=flat-square&logo=render&logoColor=FFFFFF)](https://staysphere-4ea7.onrender.com/)
 
 ## Projects
 
