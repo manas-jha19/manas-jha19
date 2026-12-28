@@ -3,7 +3,7 @@
 Full-stack developer building web applications with **Next.js, React, TypeScript, Node.js, MongoDB, and Prisma**. I mostly enjoy working on backend logic, authentication flows, and clean frontend interfaces.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/manas-jha1111)
-[![Email](https://img.shields.io/badge/manasjha2233%40gmail.com-18181B?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:manasjha2233@gmail.com)
+[![Email](https://img.shields.io/badge/manasjha.dev%40gmail.com-18181B?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:manasjha.dev@gmail.com)
 [![CodeForge Live](https://img.shields.io/badge/Live-CodeForge-18181B?style=flat-square&logo=vercel&logoColor=FFFFFF)](https://codeforge-two-jade.vercel.app)
 [![StaySphere Live](https://img.shields.io/badge/Live-StaySphere-18181B?style=flat-square&logo=render&logoColor=FFFFFF)](https://staysphere-4ea7.onrender.com/)
 
@@ -27,7 +27,7 @@ An online DSA practice and code execution platform where users solve problems in
 <br />
 
 ### [StaySphere](https://github.com/manas-jha19/StaySphere)
-A full-stack property listing web app inspired by Airbnb, built around core backend workflows like authentication, relational data modeling, image uploads, and maps.
+A full-stack property listing web app inspired by Airbnb, built around core backend workflows like authentication, data modeling, image uploads, and maps.
 
 [Live App](https://staysphere-4ea7.onrender.com/) · [Source Code](https://github.com/manas-jha19/StaySphere)
 
@@ -48,4 +48,4 @@ A full-stack property listing web app inspired by Airbnb, built around core back
 
 ---
 
-Open to **Full-Stack Developer** roles and internships — feel free to reach out on [LinkedIn](https://www.linkedin.com/in/manas-jha1111) or via [email](mailto:manasjha2233@gmail.com).
+Open to full-time **Full-Stack Developer** roles. Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/manas-jha1111) or via [email](mailto:manasjha.dev@gmail.com).
